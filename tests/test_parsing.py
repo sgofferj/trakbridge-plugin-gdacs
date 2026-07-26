@@ -42,7 +42,7 @@ from plugin.gdacs import GDACSPlugin
 # Sample GDACS RSS with various event types
 SAMPLE_RSS = b"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
-  xmlns:gdacs="http://gdacs.org/"
+  xmlns:gdacs="http://www.gdacs.org"
   xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#">
   <channel>
     <title>GDACS alerts</title>
@@ -56,10 +56,10 @@ SAMPLE_RSS = b"""<?xml version="1.0" encoding="UTF-8"?>
       <gdacs:alertlevel>Red</gdacs:alertlevel>
       <gdacs:severity value="50000"/>
       <gdacs:iscurrent>true</gdacs:iscurrent>
-      <geo:point>
+      <geo:Point>
         <geo:lat>35.0</geo:lat>
         <geo:long>140.0</geo:long>
-      </geo:point>
+      </geo:Point>
     </item>
     <item>
       <title>Wildfire in California</title>
@@ -71,10 +71,10 @@ SAMPLE_RSS = b"""<?xml version="1.0" encoding="UTF-8"?>
       <gdacs:alertlevel>Orange</gdacs:alertlevel>
       <gdacs:severity value="20000"/>
       <gdacs:iscurrent>true</gdacs:iscurrent>
-      <geo:point>
+      <geo:Point>
         <geo:lat>34.0</geo:lat>
         <geo:long>-118.0</geo:long>
-      </geo:point>
+      </geo:Point>
     </item>
     <item>
       <title>Flood in Bangladesh</title>
@@ -86,10 +86,10 @@ SAMPLE_RSS = b"""<?xml version="1.0" encoding="UTF-8"?>
       <gdacs:alertlevel>Green</gdacs:alertlevel>
       <gdacs:severity value="10000"/>
       <gdacs:iscurrent>true</gdacs:iscurrent>
-      <geo:point>
+      <geo:Point>
         <geo:lat>24.0</geo:lat>
         <geo:long>90.0</geo:long>
-      </geo:point>
+      </geo:Point>
     </item>
     <item>
       <title>Old event not current</title>
@@ -101,10 +101,10 @@ SAMPLE_RSS = b"""<?xml version="1.0" encoding="UTF-8"?>
       <gdacs:alertlevel>Red</gdacs:alertlevel>
       <gdacs:severity value="30000"/>
       <gdacs:iscurrent>false</gdacs:iscurrent>
-      <geo:point>
+      <geo:Point>
         <geo:lat>10.0</geo:lat>
         <geo:long>50.0</geo:long>
-      </geo:point>
+      </geo:Point>
     </item>
   </channel>
 </rss>

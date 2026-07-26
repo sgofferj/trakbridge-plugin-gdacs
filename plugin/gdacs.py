@@ -63,7 +63,7 @@ DEFAULT_COLOR = "-1"
 
 # RSS namespaces
 NS = {
-    "gdacs": "http://gdacs.org/",
+    "gdacs": "http://www.gdacs.org",
     "geo": "http://www.w3.org/2003/01/geo/wgs84_pos#",
 }
 
@@ -93,18 +93,6 @@ class GDACSPlugin(BaseGPSPlugin):
             "category": "custom",
             "min_poll_interval": 60,
             "hide_cot_type": True,
-            "config_fields": [
-                PluginConfigField(
-                    name="poll_interval",
-                    label="Poll interval (seconds)",
-                    field_type="number",
-                    required=False,
-                    default_value=300,
-                    help_text="How often to check for new alerts (min 60s)",
-                    min_value=60,
-                    max_value=3600,
-                ),
-            ],
             "help_sections": [
                 {
                     "title": "Overview",
@@ -168,7 +156,7 @@ class GDACSPlugin(BaseGPSPlugin):
                 continue
 
             # Parse coordinates
-            geo_point = item.find("geo:point", NS)
+            geo_point = item.find("geo:Point", NS)
             if geo_point is None:
                 continue
             lat_elem = geo_point.find("geo:lat", NS)

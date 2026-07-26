@@ -40,7 +40,7 @@ from plugin.gdacs import GDACSPlugin
 
 def test_plugin_metadata() -> None:
     """Test plugin metadata"""
-    config: Dict[str, Any] = {"poll_interval": 300}
+    config: Dict[str, Any] = {}
     plugin = GDACSPlugin(config)
 
     metadata = plugin.plugin_metadata
@@ -48,9 +48,6 @@ def test_plugin_metadata() -> None:
     assert plugin.PLUGIN_NAME == "gdacs"
     assert plugin.plugin_name == "gdacs"
 
-    # Check default value in config fields
-    interval_field = next(f for f in metadata["config_fields"] if f.name == "poll_interval")
-    assert interval_field.default_value == 300
 
 
 def test_argb_color() -> None:
