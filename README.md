@@ -27,7 +27,7 @@ This plugin pulls the RSS feed from GDACS, converts current disaster events to C
 
 | Type | Name           | Icon                          |
 |------|----------------|-------------------------------|
-| WF   | Wildfire       | Fire department icon          |
+| WF   | Wildfire       | Flame/fire icon               |
 | DR   | Drought        | Sunny icon                    |
 | EQ   | Earthquake     | Earthquake icon               |
 | TC   | Tropical Cyclone | Thunderstorm icon           |
