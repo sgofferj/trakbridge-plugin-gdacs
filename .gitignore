@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+poetry.lock
+.env
+# As per AGENTS.md:
+cert/
+*.pem
+*.key
+*.p12
+*.pfx
+AGENTS.md
+dist/
