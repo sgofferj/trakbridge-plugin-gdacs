@@ -75,7 +75,6 @@ class GDACSPlugin(BaseGPSPlugin):
 
     def __init__(self, config: Dict[str, Any]) -> None:
         super().__init__(config)
-        self._known_event_ids: set[str] = set()
 
     @classmethod
     def get_plugin_name(cls) -> str:
@@ -254,12 +253,6 @@ class GDACSPlugin(BaseGPSPlugin):
 
             # CoT type based on severity
             cot_type = "a-o-G"
-
-            # Track known events to avoid duplicates
-            event_key = guid if guid else uid
-            if event_key in self._known_event_ids:
-                continue
-            self._known_event_ids.add(event_key)
 
             timestamp_str = now.strftime("%Y-%m-%dT%H:%M:%S.%fZ")
 

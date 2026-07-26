@@ -141,13 +141,13 @@ def test_parse_current_events() -> None:
     assert "water" in str(fl_loc["custom_cot_attrib"])
 
 
-def test_parse_duplicate_events() -> None:
-    """Test that duplicate events are skipped."""
+def test_no_dedup() -> None:
+    """Test that events are returned every time (no deduplication)."""
     plugin = GDACSPlugin({})
     locations1 = plugin._parse_rss(SAMPLE_RSS)
-    # Parse again - should return empty since all events already known
+    # Parse again - should return the same events (no dedup)
     locations2 = plugin._parse_rss(SAMPLE_RSS)
-    assert len(locations2) == 0
+    assert len(locations2) == 3
 
 
 def test_parse_empty_feed() -> None:
@@ -178,7 +178,7 @@ def test_parse_sorting() -> None:
 
 if __name__ == "__main__":
     test_parse_current_events()
-    test_parse_duplicate_events()
+    test_no_dedup()
     test_parse_empty_feed()
     test_parse_sorting()
     print("All tests passed!")
