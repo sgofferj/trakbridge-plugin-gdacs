@@ -1,7 +1,7 @@
 # trakbridge-plugin-gdacs
 GDACS disaster alert plugin for TrakBridge
 
-(C) 2024 Stefan Gofferje
+(C) 2026 Stefan Gofferje
 
 Licensed under the GNU General Public License V3 or later.
 
