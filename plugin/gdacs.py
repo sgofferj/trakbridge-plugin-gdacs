@@ -90,7 +90,7 @@ class GDACSPlugin(BaseGPSPlugin):
             "display_name": "GDACS Disaster Alert Plugin",
             "description": "Get global disaster alerts from GDACS",
             "icon": "fas fa-exclamation-triangle",
-            "category": "custom",
+            "category": "osint",
             "min_poll_interval": 60,
             "hide_cot_type": True,
             "help_sections": [
