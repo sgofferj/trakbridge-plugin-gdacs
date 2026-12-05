@@ -1,6 +1,6 @@
 id: gdacs
 name: GDACS Disaster Alert Plugin
-version: "0.2.0"
+version: "0.2.1"
 entry_point: plugin/gdacs.py
 class_name: GDACSPlugin
 description: "Global Disaster Alert and Coordination System disaster alerts"
@@ -8,4 +8,4 @@ icon: "fas fa-exclamation-triangle"
 author: Stefan Gofferje
 plugin_type: gps
 tier: community
-min_trakbridge_version: "2.0.0"
+min_trakbridge_version: "2.3.0"

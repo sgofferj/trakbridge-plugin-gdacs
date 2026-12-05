@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "trakbridge-plugin-gdacs"
-version = "0.2.0"
+version = "0.2.1"
 description = "GDACS disaster alert plugin for TrakBridge"
 authors = ["Stefan Gofferje <stefan@gofferje.net>"]
 license = "GPL-3.0-or-later"
